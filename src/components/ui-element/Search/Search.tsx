@@ -3,7 +3,8 @@ import React from "react";
 
 interface Props {
     placeholder: string,
-    onEnter: (e: React.KeyboardEvent<HTMLElement>) => void
+    onEnter: (e: React.KeyboardEvent<HTMLElement>) => void,
+    value?: string
 }
 
 const Search = (props: Props) => {

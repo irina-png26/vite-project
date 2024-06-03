@@ -153,7 +153,7 @@ export const LK_employer = () => {
                 </div>
                 <div className={styles.block}>
                     <h2>Размещённые вакансии</h2>
-                    <VacanciesList post_vacancies={data?.filter((vacancy: Vacancy) => vacancy.employer === companyName)} />
+                    <VacanciesList post_vacancies={data?.filter((vacancy) => vacancy.employer === companyName)} />
                     <div className={styles.paddings}>
                         <Link to="/createVacancy" >
                             <Button
@@ -168,7 +168,7 @@ export const LK_employer = () => {
 
                     <button
                         className={styles.ButtonSave}
-                        onClick={(e: React.MouseEvent<HTMLButtonElement>) => submit(e)}
+                        onClick={e => submit(e)}
                     >
                         Сохранить изменения
                     </button>

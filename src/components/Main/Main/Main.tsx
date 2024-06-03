@@ -65,11 +65,11 @@ export const Main = () => {
     const [sortFilter, setSortFilter] = useState('base')
     const [filterType, setFilterType] = useState('base')
     const [modalVisibility, setModalVisibility] = useState(false)
-    const [restrictions, setRestrictions] = useState([])
+    const [restrictions, setRestrictions] = useState<string[]>([])
 
     const filteredPosts: Vacancy[] = useFilters(post_vacancies, searchInput, filters, filterType, restrictions)
 
-    const filterVacancies = (values: any[]) => {
+    const filterVacancies = (values:  string[]) => {
         setRestrictions(values)
         setFilterType(sortFilter)
         setModalVisibility(false)
@@ -78,7 +78,7 @@ export const Main = () => {
     //пагинация
     const itemsPerPage = 3
 
-    const [currentItems, setCurrentItems] = useState([]);
+    const [currentItems, setCurrentItems] = useState<Vacancy[]>([]);
     const [pageCount, setPageCount] = useState(0)
     const [itemOffset, setItemOffset] = useState(0);
 
